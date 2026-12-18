@@ -53,3 +53,8 @@ measurements. Environment Lab retains task and checker contracts.
 Generated runs belong in ignored `runs/`; compact reviewed records belong in
 `evidence/`. New experiments use the OpenSpec change structure. No experiment
 adapter or harness is added until its change is reviewed.
+
+## License
+
+Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your
+option.
